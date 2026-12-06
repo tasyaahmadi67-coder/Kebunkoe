@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Kebun Bersama</string>
+    <string name="app_tagline">Pantau tanaman &amp; cuaca bersama kelompok</string>
+    <string name="accessibility_bar_title">Ramah Tuli</string>
+    <string name="action_decrease_text">Perkecil Teks</string>
+    <string name="action_increase_text">Perbesar Teks</string>
+    <string name="action_high_contrast">Kontras</string>
+    <string name="action_reduce_motion_on">Animasi Mati</string>
+    <string name="action_reduce_motion_off">Tenang</string>
+    <string name="tab_plants">Tanaman</string>
+    <string name="tab_weather">Cuaca</string>
+    <string name="tab_guide">Panduan</string>
+    <string name="tab_admin">Pendamping</string>
+    <string name="action_undo">Batalkan</string>
+</resources>

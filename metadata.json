@@ -1,0 +1,6 @@
+{
+  "name": "Kebun Bersama",
+  "description": "Aplikasi monitoring tanaman dan pendampingan kelompok inklusif ramah Tuli dengan prakiraan cuaca langsung.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
